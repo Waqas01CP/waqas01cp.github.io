@@ -1502,3 +1502,49 @@ or rose above 77%, so the set counts. Two medium-load sets have now
 failed this page and the page before alike: 447 MB free on 2026-11-04,
 728 MB today. Whether the medium band should narrow is for the chat
 (Report 16, 6.1).
+
+# Round 14, 2026-11-27 (UTC; 28 Nov local): the job aggregator's counts
+
+**The master's two new counts are on the page, for Waqas's push**
+(ed7d763). Asked by him directly, from the resume chat's change of the
+same day; no brief.
+
+[VERIFIED] The master: 195 lines, MD5 a3e2ebcb4ab59a9712cff877167a1af0,
+file time 2026-11-27T20:51:52Z. Against the copy traced in round 13 it
+differs in lines 15 (a note above the Portfolio Intro, not on the page),
+17 (the Portfolio Intro: the job aggregator carries 62 decision records,
+was 55) and 83 (the aggregator's bullet: "Five independent audits and 62
+decision records as of Nov 2026", was six and 55). Carried by script
+(`content17.py`, session scratchpad), verify first: today's intro and
+bullet are the old lines exactly, and re-serialising moves no byte.
+
+[VERIFIED] Trace 467 of 467; three defeats fail it (exit 1): the page
+before against the new master, the new page against the old master, and
+a page copy with 62 planted as 63. Built twice, byte-identical; a fresh
+clone builds byte-identical to ed7d763. The page: 97,516 to 97,535 bytes,
+19,065 to 19,075 gzipped. No tracked file still gives the old counts.
+
+The CV PDF still says "55 decision records". It is the resume chat's to
+rebuild; reported, not changed.
+
+## The standing checks
+
+Each defeat first, 2026-11-27 21:52:00Z to 22:24:32Z, Chrome
+158.0.8127.88 and Edge 158.0.4370.45. Tree at load in full mode matching
+the page without layout skipping in 32 of 32 loads, default mode adding
+no node in 32 (defeats: 0403c68, 4 of 4 loads; a planted paragraph).
+Keyboard 90 of 90 (defeat 58 of 60). axe 0 violations in 12 of 12 cells
+(defeat: 12). Contrast 0 below AA, 17 and 106 unmeasured (defeat fails).
+Anchors 150 of 150 (defeat 76 of 132). Layout clean at fourteen widths,
+scripts on and off (defeats 13, 11 and 7). No broken word from 1060 to
+1920 px (defeat fails at 980). Marker passes (defeat: 10 of 10 labels at
+every width). No joined words in Chrome and Edge at 1366 and 360 px
+(defeat 58 and 59).
+
+Lighthouse at light load (1,461 MB free, CPU median 1.6% over the minute
+before, from 22:18:44Z; Waqas's Chrome open, 20 processes): this page LCP
+2,254 ms, CLS 0.0001, TBT 33 ms; the page before (35567ec) 2,255 ms,
+0.0001, 25 ms; the 600 ms defeat fails (TBT 2,205 ms). The same page gave
+TBT 183 ms at light load on 2026-11-09 with 876 MB free and 17.5% CPU: a
+quieter machine, a lower figure, which agrees with Waqas's view that the
+medium-load fail came from load. Indicated, not tested.

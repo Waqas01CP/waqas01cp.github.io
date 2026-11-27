@@ -6,8 +6,8 @@ status: current
 
 # STATE
 
-**Verified against commit c6d82ec, the last commit before this file's
-update, 2026-11-09T16:57Z, by the Brief 16 implementing session.** This is
+**Verified against commit ed7d763, the last commit before this file's
+update, 2026-11-27T22:25Z, by the implementing session.** This is
 the only line in this file that names a commit. Created 2026-09-23T01:00Z by the
 architecture chat, from the new-project setup procedure in the operator's cross-project Working
 Method, which lives in his private vault and is deliberately not linked from
@@ -43,6 +43,11 @@ the clearing in the task's row.
 Update the verified-against line whenever you touch this file.
 
 ## Headline
+
+**2026-11-27: the master's new counts for the job aggregator (62
+decision records, five audits) on the page, at Waqas's request, for his
+push. The CV PDF still says 55, the resume chat's to rebuild. Lighthouse
+at light load passes, TBT 33 ms.** Before that:
 
 **Brief 16, 2026-11-09, pushed and live, checked: the files
 people read name employers as the site's readers, the records call the
@@ -191,7 +196,9 @@ No open rows. Finished ones are in `docs/reference/completed.md`.
 
 | Item | Blocked on | Who | Since |
 |---|---|---|---|
-| Lighthouse at medium load: this page and the live page fail ADR-0009 alike (TBT medians 258 and 231 ms, 2026-11-09), pass at light (183 and 156) | The architecture chat, to decide what follows | Chat | 2026-11-09 |
+| Lighthouse at medium load: this page and the live page fail ADR-0009 alike (TBT medians 258 and 231 ms, 2026-11-09), pass at light (183 and 156; on 2026-11-27, 33 and 25 on a quieter machine) | The architecture chat, to decide what follows | Chat | 2026-11-09 |
+| The push of ed7d763 and its records; then the live check | The operator | Operator | 2026-11-27 |
+| The CV PDF says 55 decision records for the job aggregator; the master says 62 since 2026-11-27 | The resume chat, through the operator | Operator | 2026-11-27 |
 
 ## Known unverified
 
