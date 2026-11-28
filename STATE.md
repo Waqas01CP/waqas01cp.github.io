@@ -46,8 +46,8 @@ Update the verified-against line whenever you touch this file.
 
 **2026-11-27: the master's new counts for the job aggregator (62
 decision records, five audits) on the page, at Waqas's request, for his
-push. The CV PDF still says 55, the resume chat's to rebuild. Lighthouse
-at light load passes, TBT 33 ms.** Before that:
+push; pushed and live, checked 2026-11-28. The CV PDF rebuilt with 62, checked
+and committed. Lighthouse at light load passes, TBT 33 ms.** Before that:
 
 **Brief 16, 2026-11-09, pushed and live, checked: the files
 people read name employers as the site's readers, the records call the
@@ -197,8 +197,6 @@ No open rows. Finished ones are in `docs/reference/completed.md`.
 | Item | Blocked on | Who | Since |
 |---|---|---|---|
 | Lighthouse at medium load: this page and the live page fail ADR-0009 alike (TBT medians 258 and 231 ms, 2026-11-09), pass at light (183 and 156; on 2026-11-27, 33 and 25 on a quieter machine) | The architecture chat, to decide what follows | Chat | 2026-11-09 |
-| The push of ed7d763 and its records; then the live check | The operator | Operator | 2026-11-27 |
-| The CV PDF says 55 decision records for the job aggregator; the master says 62 since 2026-11-27 | The resume chat, through the operator | Operator | 2026-11-27 |
 
 ## Known unverified
 

@@ -1548,3 +1548,16 @@ before, from 22:18:44Z; Waqas's Chrome open, 20 processes): this page LCP
 TBT 183 ms at light load on 2026-11-09 with 876 MB free and 17.5% CPU: a
 quieter machine, a lower figure, which agrees with Waqas's view that the
 medium-load fail came from load. Indicated, not tested.
+
+## After the push, 2026-11-28 (UTC)
+
+[VERIFIED] Waqas pushed ed7d763 and 6a6cee7. At 16:26:31Z, 25 of 25 live
+files equal to 6a6cee7 by SHA-256; the check against 35567ec reports
+`index.html`.
+
+[VERIFIED] The resume chat's rebuilt CV PDF: 58,561 bytes, MD5
+d67c4f4c051624cb51fe7930a4683dc6. Its text differs from the last PDF in
+one line only, 55 decision records to 62. It arrived named in lower case
+(the trap of 2026-10-19), so the name check failed; renamed on disk to
+the tracked name, then Brief 6's checks 14 of 15, the fifteenth the
+known user-name probe. The doctored copy passes 2 of 15.
