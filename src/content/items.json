@@ -139,7 +139,7 @@
     "tier": 2,
     "title": "Portfolio Gallery: Portfolio Site Template and Design Gallery",
     "start": "2026-10",
-    "end": "present",
+    "end": "2026-11",
     "source": "master-cv:projects/portfolio-gallery",
     "stack": [
       "Python",
@@ -176,7 +176,7 @@
     "tier": 2,
     "title": "Portfolio Site",
     "start": "2026-09",
-    "end": "present",
+    "end": "2026-10",
     "source": "master-cv:projects/portfolio-site",
     "stack": [
       "Python",
