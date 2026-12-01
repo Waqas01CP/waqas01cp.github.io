@@ -19,8 +19,8 @@ Sharif confirmed on 2026-10-10:
   the code. Added by Claude Code on 2026-10-10, under his word
   that readers relevant to this repository may be added.
 
-**Current as of 2026-11-27 UTC**, Claude Code's lane re-measured after
-the job aggregator's new counts. Written by Claude Code, in its lane: what the site
+**Current as of 2026-12-01 UTC**, Claude Code's lane re-measured after
+two projects' end dates. Written by Claude Code, in its lane: what the site
 does and how, the stack, the qualities, the numbers, the limits, and the
 timeline's rows for what was built. **The architecture chat's sections**
 (the problem, where it is going, Waqas Sharif's role, the excluded list
@@ -197,7 +197,7 @@ what waits is listed here with its source, as of 2026-10-10, updated 2026-11-07:
 | What | Value | Date | Source |
 |---|---|---|---|
 | Hand-written source | `build.py` 839 lines; 3 tools, 1,097 lines; 12 templates, 527 lines; 1 stylesheet, 1,579 lines; 2 scripts, 649 lines; 2 content files, 650 lines | 2026-11-04 | `git ls-files`, `wc -l` |
-| Built page | `index.html` 97,535 bytes, 19,075 gzipped; stylesheet 52,780 and 12,489; `site.js` 21,841 and 6,992; `knot.js` 5,638 and 2,215; fonts 78,396 bytes; the CV PDF 58,561 bytes, one A4 page; the link-preview image 1,244,041 bytes, fetched by crawlers only | 2026-11-27 | `wc -c`; Python's gzip, level 6 |
+| Built page | `index.html` 97,699 bytes, 19,109 gzipped; stylesheet 52,780 and 12,489; `site.js` 21,841 and 6,992; `knot.js` 5,638 and 2,215; fonts 78,396 bytes; the CV PDF 58,561 bytes, one A4 page; the link-preview image 1,244,041 bytes, fetched by crawlers only | 2026-12-01 | `wc -c`; Python's gzip, level 6 |
 | Live performance | Lighthouse 13.5.0, default mobile, median of five. At light load, Chrome 155, 2026-10-19: LCP 1,670 ms, CLS 0, TBT 63 ms (runs 280, 74, 63, 0, 11); 116,556 bytes transferred. At medium load, Chrome 155, 2026-10-21, the first audit's set: LCP 1,725 ms, CLS 0.031 (above 0 in 3 of 5 runs; the local copy 0 in 5 of 5; cause not tested), TBT 113 ms. ADR-0009 limits: 2,500 ms, 0.1, 200 ms; results compared only within a load level | 2026-10-21 | `logs/2026-10-19-role-wording.md`, Brief 10; `logs/audit/2026-10-21-first-audit.md` |
 | Accessibility, automated | axe-core 4.14.0: 0 violations in 12 cells (360 and 1366 px; light, device dark, switched dark; panels closed and open), in Chrome and in Edge | 2026-10-07 | Same log, rounds 1 to 2 |
 | Accessibility at load | The full-mode accessibility tree matches the page without layout skipping in 32 of 32 loads locally and 16 of 16 per browser on the live site | 2026-10-07 | Same log |
@@ -206,7 +206,7 @@ what waits is listed here with its source, as of 2026-10-10, updated 2026-11-07:
 | Content | 17 items and 10 skills groups; 467 blocks of text traced to the master, 0 not; every master bullet (42), italic sentence (26), skills line, course and certificate, the summary, the Portfolio Intro and the Portfolio Footer on the page; 11 of 11 project links and the footer's link | 2026-11-27 | `tools/check_content.py` |
 | Checks on the page, locally | Tree at load in full mode matching the page without layout skipping in 32 of 32 loads, default mode adding no node in 32; keyboard 90 of 90; axe-core 0 violations in 12 cells; measured contrast 0 elements below AA in light and dark at 360 and 1366 px, with 17 and 106 over a gradient unmeasured; the layout check clean at fourteen widths, scripts on and off; no word of a timeline card broken from 1060 to 1920 px; the reading marker never over a label; anchors 150 of 150; no joined words at 360 and 1366 px in Chrome 158 and Edge 158. Lighthouse, Chrome 158, at light load (1,461 MB free, CPU median 1.6% over the minute before, 22:18Z; Waqas's own Chrome open): median LCP 2,254 ms, CLS 0.0001, TBT 33 ms; the page before this change 2,255 ms, 0.0001, 25 ms; the defeat fails (TBT 2,205 ms). On 2026-11-09 the same page failed at medium load, TBT 258 ms, and passed at light, 183 ms | 2026-11-27 | `logs/2026-10-19-role-wording.md`, round 14 |
 | Decision records | 13, 2 superseded; 59 dated Changes rows | 2026-11-09 | `docs/decisions/` |
-| History | 132 commits, the first at 2026-09-25T21:42Z, to `ed7d763`; 9 session logs, 36 rows in their index | 2026-11-27 | `git log`, `logs/` |
+| History | 135 commits, the first at 2026-09-25T21:42Z, to `554b4d5`; 9 session logs, 37 rows in their index | 2026-12-01 | `git log`, `logs/` |
 | Cost | None | 2026-10-10 | Free plans only |
 
 ## How it was built
@@ -257,6 +257,7 @@ architecture chat's.
 | 2026-11-04 | Decided: the timeline's columns counted per group of overlapping cards, his choice among three prototypes; the site's own address allowed in og:url, og:image and twitter:image only (ADR-0002 and ADR-0007 Changes) |
 | 2026-11-05 | Decided: Rahzaan ends in Aug 2026, on the master first (2026-11-06) |
 | 2026-11-27 | The job aggregator's counts from the master: 62 decision records and five audits |
+| 2026-12-01 | Portfolio Site ends Oct 2026 and Portfolio Gallery Nov 2026, from the master |
 | 2026-11-09 | Rahzaan ends in Aug 2026 on the page and the timeline, with the master's other changes of 2026-11-06 and a new CV PDF; the files people read name employers as the site's readers |
 
 ## Waqas Sharif's role
@@ -347,7 +348,9 @@ the only deeper destination (ADR-0008), and no reuse of this repository
   medium load** (TBT medians 258 and 231 ms, 728 MB free), and passed at
   light load (183 and 156 ms, 876 MB free). On 2026-11-04 the same page
   measured 74 ms at light load, and on 2026-11-27, with the machine
-  quieter (1,461 MB free, CPU 1.6%), 33 ms. The cause of the rise is not
+  quieter (1,461 MB free, CPU 1.6%), 33 ms; on 2026-12-01, at medium load
+  (641 MB free), both pages failed again, 567 and 587 ms. The cause of the
+  rise is not
   tested
   (`logs/2026-10-19-role-wording.md`, round 13).
 - **Lighthouse on this machine appears to depend on its free memory.**

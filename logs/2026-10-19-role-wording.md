@@ -1561,3 +1561,63 @@ one line only, 55 decision records to 62. It arrived named in lower case
 (the trap of 2026-10-19), so the name check failed; renamed on disk to
 the tracked name, then Brief 6's checks 14 of 15, the fifteenth the
 known user-name probe. The doctored copy passes 2 of 15.
+
+# Round 15, 2026-12-01 (UTC): Portfolio Site and Portfolio Gallery end
+
+**Both projects' end dates from the master are on the page, for Waqas's
+push** (554b4d5). Asked by him directly; no brief.
+
+[VERIFIED] f10b740, the CV PDF, is live: 25 of 25 files at 13:10:16Z;
+the check against 6a6cee7 reports the PDF.
+
+[VERIFIED] The master: 195 lines, MD5 e033d6ac9486dfd11326123261d29dac,
+file time 2026-12-01T11:13:40Z. Against round 14's copy it differs in
+line 15 (the note above the Portfolio Intro, not on the page), line 89
+(Portfolio Gallery, "Oct to Nov 2026", was "Oct 2026 to Present") and
+line 105 (Portfolio Site, "Sep to Oct 2026", was "Sep 2026 to Present").
+
+**Checked before applying, at his request.** The reason given was that
+development on both is complete and upkeep does not extend an end date.
+This repository's history: 93 commits in October, the site built and
+live; 16 in November, four of them touching code, on 4 and 5 November
+(4e5f15c, b213b6d, 0f16c48: the timeline's columns for new projects, the
+link preview, its description rule), the rest content upkeep and
+records. ADR-0013, the thirteenth record the master's bullet counts, is
+dated 2026-11-04. I first flagged the October end on that evidence;
+Waqas answered that completing a project and maintaining it differ, and
+small later upgrades do not move the end date, the usual CV practice.
+He chose to keep "13 decision records" as upkeep. portfolio-gallery's
+last commit is 2dad415, 2026-11-18, with nothing newer on GitHub.
+
+Carried by script (`content18.py`, session scratchpad), verify first:
+each old heading's dates equal today's start and end. Built as of
+2026-12, the month's refresh, so the timeline gains December while the
+Job Aggregator runs to Present.
+
+[VERIFIED] Trace 467 of 467; the page before against the new master and
+the new page against the old master both fail it (exit 1). Built twice,
+byte-identical; a fresh clone builds byte-identical to 554b4d5. The page:
+97,535 to 97,699 bytes, 19,075 to 19,109 gzipped.
+
+## The standing checks
+
+Each defeat first, 2026-12-01 11:55:03Z to 13:05:20Z, Chrome and Edge 158.
+Tree in full mode 32 of 32 loads, default mode adding no node in 32;
+keyboard 90 of 90 (defeat 58 of 60); axe 0 in 12 of 12 (defeat 12);
+contrast 0 below AA, 17 and 108 unmeasured (defeat fails); layout clean
+at fourteen widths, scripts on and off (defeats 13, 11, 7); no broken
+word (defeat fails); marker passes (defeat 10 of 10); no joined words in
+Chrome and Edge (defeat 58 and 59).
+
+Anchors: the first run gave 148 of 150, two links at 1366 px not landing
+(#certifications 726 px off, #skills not scrolled), with free memory
+under 440 MB. Rerun: 150 of 150 twice on this page, 150 of 150 on the
+page before. Load is indicated as the cause, not tested (defeat 76 of
+132).
+
+Lighthouse: set 1 at heavy load (433 MB free) is void. Set 2 at medium
+load (641 MB free, CPU median 11.6%, from 12:58:29Z): this page LCP
+2,477 ms, TBT 567 ms; the page before (f10b740, live) 2,568 ms, 587 ms;
+both fail ADR-0009, and stand as fails. The defeat fails (TBT 2,355 ms).
+As on 2026-11-09, the live page fails alike, so the change does not
+explain it.

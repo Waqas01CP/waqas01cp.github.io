@@ -6,8 +6,8 @@ status: current
 
 # STATE
 
-**Verified against commit ed7d763, the last commit before this file's
-update, 2026-11-27T22:25Z, by the implementing session.** This is
+**Verified against commit 554b4d5, the last commit before this file's
+update, 2026-12-01T13:16Z, by the implementing session.** This is
 the only line in this file that names a commit. Created 2026-09-23T01:00Z by the
 architecture chat, from the new-project setup procedure in the operator's cross-project Working
 Method, which lives in his private vault and is deliberately not linked from
@@ -43,6 +43,10 @@ the clearing in the task's row.
 Update the verified-against line whenever you touch this file.
 
 ## Headline
+
+**2026-12-01: Portfolio Site ends Oct 2026 and Portfolio Gallery Nov
+2026, from the master, for the operator's push. Lighthouse failed this page
+and the live page alike at medium load.** Before that:
 
 **2026-11-27: the master's new counts for the job aggregator (62
 decision records, five audits) on the page, at Waqas's request, for his
@@ -196,7 +200,8 @@ No open rows. Finished ones are in `docs/reference/completed.md`.
 
 | Item | Blocked on | Who | Since |
 |---|---|---|---|
-| Lighthouse at medium load: this page and the live page fail ADR-0009 alike (TBT medians 258 and 231 ms, 2026-11-09), pass at light (183 and 156; on 2026-11-27, 33 and 25 on a quieter machine) | The architecture chat, to decide what follows | Chat | 2026-11-09 |
+| Lighthouse at medium load: this page and the live page fail ADR-0009 alike (TBT medians 258 and 231 ms on 2026-11-09; 567 and 587 ms on 2026-12-01), pass at light (183 and 156; 33 and 25 on 2026-11-27, a quieter machine) | The architecture chat, to decide what follows | Chat | 2026-11-09 |
+| The push of 554b4d5 and its records; then the live check | The operator | Operator | 2026-12-01 |
 
 ## Known unverified
 

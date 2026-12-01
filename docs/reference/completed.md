@@ -28,6 +28,8 @@ Proof is a commit, a decision record or a log filename. Never a file path.
 | Content trace: the master's project links read and checked as links, after the master moved Rahzaan's links onto its project line | [VERIFIED] | 2026-10-10 | logs/2026-10-07-tree-parity.md, round 8. PASS against the current master; three defeat cases each exit 1 |
 | Every documented file's frontmatter readable as YAML: four descriptions holding a colon and a space quoted | [VERIFIED] | 2026-10-10 | logs/2026-10-07-tree-parity.md, round 9. PyYAML: 4 of 36 rejected before, 0 after |
 | A licence notice: all rights reserved, at the operator's instruction; README.md brought current | [VERIFIED] | 2026-10-10 | Same log, round 9 |
+| Portfolio Site ends Oct 2026, Portfolio Gallery Nov 2026, on the page and the timeline | [VERIFIED] | 2026-12-01 | 554b4d5; trace 467 of 467; logs/2026-10-19-role-wording.md, round 15 |
+| The CV PDF live | [VERIFIED] | 2026-12-01 | f10b740; 25 of 25 files at 13:10:16Z; defeat: 6a6cee7 reports the PDF |
 | The CV PDF with the job aggregator's 62 decision records; was blocked on the resume chat | [VERIFIED] | 2026-11-28 | Its only text change from the last PDF; Brief 6's checks 14 of 15 (the user-name probe); doctored copy 2 of 15; 58,561 bytes, MD5 d67c4f4c051624cb51fe7930a4683dc6 |
 | Round 14 pushed and live: every live file equal to the build; was blocked on the push | [VERIFIED] | 2026-11-28 | 6a6cee7; 25 of 25 files by SHA-256 at 16:26:31Z; defeat: 35567ec reports the page |
 | The master's counts for the job aggregator on the page: 62 decision records, five audits | [VERIFIED] | 2026-11-27 | ed7d763; trace 467 of 467, three defeats failing; logs/2026-10-19-role-wording.md, round 14 |
